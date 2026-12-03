@@ -1,0 +1,25 @@
+Napisz program który w konsoli generuje 5 haseł.
+Wygenerowane hasło składa się z znaków bez powtórzeń.
+Złożone:
+ - 3 znaków alfa numerycznych (0-9)
+ - 3 znaków specjalnych !@#$%^&*()_+
+ - z znaków alfabetu łacińskiego 3 a-z 3 A-Z
+
+Całość ma być pomieszana i złożona jako tekst (string).
+Zastosuj programowanie obiektowe.
+
+Zadanie 1
+Napisz program na WPF, który
+oblicza koszt spalania paliwa motocykla hondy shadow 750, bordowy kolor.
+Aplikacja posiada zdjęcie. Koszt przejechania dystansu. Pole Ceny paliwa.
+Pole przejechanego dystansu. Średnia spalania.
+
+
+Zadanie 2
+Utwórz dziennik zdarzeń. Dziennik zdarzeń posiada 1 pole, nazwa wydarzenia i po kliknięciu dodaje do listy pod spodem wyświetla się ta lista.
+
+Zadanie 3
+Napisz program, który analizator tekstu, wyszukaj jedną zwrotkę piosenki dowolnej skopiuj ją i wklej do analizatora.
+Analizator ma określić ile wierszy, ile spacji, ile samogłosek, spółgłosek, dużych liter, małych liter, znaków specjalnych, i powtarzających się fraz 3 literowych. Każda analiza jest w osobnej funkcji. 
+
+

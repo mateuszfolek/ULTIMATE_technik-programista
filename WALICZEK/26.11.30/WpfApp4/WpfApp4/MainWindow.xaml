@@ -1,0 +1,41 @@
+﻿<Window x:Class="WpfApp4.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfApp4"
+        mc:Ignorable="d"
+        Title="Analizator Tekstu" Height="450" Width="800">
+    <StackPanel>
+        <TextBlock Text="Analizator tekstu"></TextBlock>
+        <TextBox x:Name="Tekst" Height="138" TextWrapping="Wrap"  VerticalScrollBarVisibility="Auto" AcceptsReturn="True"></TextBox>
+        <Button Content="ANALIZUJ" Click="ANALIZUJ"></Button>
+        <UniformGrid Columns="2" Rows="8">
+            <TextBlock Text="Liczba Wierszy"></TextBlock>
+            <TextBlock x:Name="wiersze"></TextBlock>
+            
+            <TextBlock Text="Liczba spacji"></TextBlock>
+            <TextBlock x:Name="spacje"></TextBlock>
+            
+            <TextBlock Text="Liczba samogłosek"></TextBlock>
+            <TextBlock x:Name="samogloski"></TextBlock>
+
+            <TextBlock Text="Liczba spółgłosek"></TextBlock>
+            <TextBlock x:Name="spolgloski"></TextBlock>
+
+            <TextBlock Text="Liczba duzych liter"></TextBlock>
+            <TextBlock x:Name="duzelitery"></TextBlock>
+
+            <TextBlock Text="Liczba malych liter"></TextBlock>
+            <TextBlock x:Name="malelitery"></TextBlock>
+
+            <TextBlock Text="Liczba Znaków specjalnych"></TextBlock>
+            <TextBlock x:Name="znakispecjalne"></TextBlock>
+        
+            
+            <TextBlock Text="Liczba fraz 3 literowych powtarzających się"></TextBlock>
+            <TextBlock x:Name="frazy"></TextBlock>
+           
+        </UniformGrid>
+    </StackPanel>
+</Window>

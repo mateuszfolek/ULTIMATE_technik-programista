@@ -1,0 +1,50 @@
+
+using System;
+using System.Windows;
+
+namespace Bankomat
+{
+    public partial class MainWindow : Window
+    {
+        decimal saldo = 250000;
+
+        public MainWindow()
+        {
+            InitializeComponent();
+            SaldoText.Text = saldo + " zł";
+        }
+
+        private void Wplac_Click(object sender, RoutedEventArgs e)
+        {
+            if (decimal.TryParse(KwotaTextBox.Text, out decimal kwota) && kwota > 0)
+            {
+                saldo += kwota;
+                SaldoText.Text = saldo + " zł";
+                KomunikatText.Text = "Wplacono pomyslnie " + kwota + " zł";
+                KwotaTextBox.Clear();
+            }
+            else
+            {
+                KomunikatText.Text = "Podaj poprawna kwote";
+            }
+        }
+
+        private void Wyplac_Click(object sender, RoutedEventArgs e)
+        {
+            if (decimal.TryParse(KwotaTextBox.Text, out decimal kwota) && kwota > 0)
+            {
+                if (kwota <= saldo)
+                {
+                    saldo -= kwota;
+                    SaldoText.Text = saldo + " zł";
+                    KomunikatText.Text = "Wyplacono " + kwota + " zł";
+                    KwotaTextBox.Clear();
+                }
+            }
+            else
+            {
+                KomunikatText.Text = "Podaj poprawna kwote";
+            }
+        }
+    }
+}

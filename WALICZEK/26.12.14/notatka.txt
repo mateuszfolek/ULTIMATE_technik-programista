@@ -1,0 +1,11 @@
+map() -> zwraca tablice
+filter() -> zwraca tablice (filtruje)
+reduce() -> jeden wynik (agregujaca)
+find() -> element,undefined(szuka)
+some() -> boolean (czy znajduje się jeden)
+every() -> boolean (czy każdy)
+sort() -> tablice (sortuje, dwa parametry)
+includes() -> boolean (czy zawiera)
+findindex() -> int(szuka index)
+slice() -< tablice(pobiera dany fragment)
+!!!!!foreach() -> raczej nie react i angular lepiej map()
